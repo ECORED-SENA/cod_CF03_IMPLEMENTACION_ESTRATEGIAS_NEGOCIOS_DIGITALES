@@ -19,10 +19,10 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Microcontroladores y sensores',
+      tema: 'Evaluación de conocimientos sobre contenidos, normativa y medición digital',
       titulo: 'Cuestionario',
       introduccion:
-        '<b>Objetivo:</b> evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b>Objetivo:</b> evaluar la comprensión de los conceptos relacionados con la gestión de contenidos digitales, el cumplimiento normativo, la analítica y los indicadores de rendimiento, mediante la aplicación de conocimientos para el seguimiento, la evaluación y la optimización de estrategias digitales.',
       barajarPreguntas: false,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -30,60 +30,28 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Cuál es un criterio adecuado para seleccionar el formato de un contenido digital?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto: 'La cantidad de recursos guardados en carpetas digitales.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto: 'El propósito comunicativo y el público al que se dirige.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto: 'La frecuencia de mantenimiento de los equipos empleados.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
-        },
-        {
-          id: 2,
-          texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'bValues',
+              texto: 'El número de aplicaciones instaladas en algunos equipos.',
               esCorrecta: false,
             },
           ],
@@ -91,29 +59,66 @@ export default {
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
-          id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
+          id: 2,
+          texto:
+            '¿Qué acción corresponde a la etapa de revisión de un contenido digital?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Publicar el archivo en todas las plataformas existentes.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Eliminar versiones anteriores sin comprobar su utilidad.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Distribuir el contenido sin comprobar su calidad previa.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Verificar la ortografía, la redacción y la calidad técnica.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 3,
+          texto:
+            '¿Cuál es la finalidad del control de versiones en la gestión de contenidos?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Diferenciar las modificaciones y versiones de un recurso.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto:
+                'Aumentar el total de archivos publicados en cada entorno.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Reemplazar todos los procedimientos de revisión de obras.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Borrar los archivos anteriores después de su publicación.',
               esCorrecta: false,
             },
           ],
@@ -123,28 +128,28 @@ export default {
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            '¿Qué principio de arquitectura de la información permite organizar contenidos según su importancia y relación?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'La accesibilidad del medio.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'La escalabilidad del medio.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto: 'La jerarquía del contenido.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'La consistencia del diseño.',
               esCorrecta: false,
             },
           ],
@@ -153,28 +158,33 @@ export default {
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto:
+            '¿Qué característica favorece una navegación funcional en un entorno digital?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto:
+                'Permitir localizar información y volver a varias secciones.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Reunir todas las categorías sin ninguna distinción visible.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Cambiar continuamente las etiquetas de los menús digitales.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Limitar los enlaces internos a la página inicial del sitio.',
               esCorrecta: false,
             },
           ],
@@ -184,28 +194,32 @@ export default {
         {
           id: 6,
           texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
+            '¿Qué debe comprobarse antes de utilizar una fotografía de terceros en un contenido comercial?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'El tamaño de la imagen y sus formatos disponibles para uso.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'La popularidad de la imagen y sus visualizaciones públicas.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto:
+                'Los permisos y las condiciones legales para su utilización.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'La antigüedad de la imagen y los comentarios que ya recibe.',
               esCorrecta: false,
             },
           ],
@@ -215,29 +229,33 @@ export default {
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué criterio debe aplicarse al recopilar datos personales mediante un formulario digital?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Solicitar datos extra para futuras campañas promocionales.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Compartir los registros con todas las áreas de un negocio.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Conservar datos privados sin revisar su finalidad inicial.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
+              texto:
+                'Recopilar solo los datos necesarios para un fin declarado.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
@@ -246,28 +264,32 @@ export default {
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué condición debe cumplirse al presentar productos en una tienda virtual?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto:
+                'Destacar la publicidad por encima de las condiciones de venta.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Informar las características, precios y disponibilidad reales.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Publicar beneficios sin precisar las condiciones de la oferta.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Modificar los precios después de iniciar el proceso de compra.',
               esCorrecta: false,
             },
           ],
@@ -277,28 +299,28 @@ export default {
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué práctica favorece la gestión responsable de la información digital?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Autorizar a todo el personal a modificar los registros.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Conservar copias distintas sin identificar su vigencia.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto: 'Asignar permisos de acceso según las responsabilidades.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Compartir datos sin definir unas medidas de protección.',
               esCorrecta: false,
             },
           ],
@@ -307,29 +329,28 @@ export default {
         },
         {
           id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+          texto: '¿Cuál es uno de los propósitos de la analítica digital?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto: 'Reconocer tendencias y fundamentar decisiones con datos.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Sustituir objetivos por todos los registros disponibles.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Garantizar resultados positivos para todas las campañas.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Evitar comparar los resultados obtenidos entre periodos.',
               esCorrecta: false,
             },
           ],
@@ -339,28 +360,32 @@ export default {
         {
           id: 11,
           texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
+            '¿Qué acción contribuye a mejorar la calidad de los datos antes de analizarlos?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto:
+                'Agrupar registros sin diferenciar sus fuentes originales.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Detectar duplicados, datos ausentes y errores de ingreso.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Cambiar los valores hasta alcanzar las metas proyectadas.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Seleccionar solo los registros con resultados favorables.',
               esCorrecta: false,
             },
           ],
@@ -370,29 +395,29 @@ export default {
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Cuál es la secuencia utilizada para orientar decisiones mediante la analítica digital?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Decisión, interpretación, resultado y dato.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Resultado, decisión, dato e interpretación.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Interpretación, dato, decisión y resultado.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
+              texto: 'Dato, resultado, interpretación y decisión.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
@@ -401,29 +426,29 @@ export default {
         {
           id: 13,
           texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+            'Un anuncio registra 500 clics y 20.000 impresiones. ¿Cuál es su tasa de clics (CTR)?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: '0,5 %.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: '1,5 %.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: '3,5 %.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
+              texto: '2,5 %.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
@@ -432,28 +457,28 @@ export default {
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
-          imagen: '@/assets/actividad/imagen4.png',
+            'Una actividad digital obtiene 40 conversiones a partir de 1.000 visitas. ¿Cuál es su tasa de conversión?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto: '2 %.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto: '4 %.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto: '5 %.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: '8 %.',
               esCorrecta: false,
             },
           ],
@@ -463,28 +488,191 @@ export default {
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
+            'Una actividad requiere una inversión de $600.000 y genera 120 adquisiciones. ¿Cuál es el costo por adquisición (CPA)?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: '$4.000.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: '$4.500.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: '$5.000.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: '$6.000.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 16,
+          texto:
+            'Una actividad genera ingresos de $1.500.000 y tiene una inversión total de $1.000.000, sin otros costos. ¿Cuál es su retorno de la inversión (ROI)?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto: '50 %.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: '25 %.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: '75 %.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: '10 %.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 17,
+          texto:
+            '¿Qué condición permite realizar comparaciones consistentes durante el seguimiento de indicadores?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Cambiar los métodos de cálculo en cada periodo evaluado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Utilizar criterios uniformes de medición entre periodos.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Comparar los registros expresados en unidades distintas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Priorizar solamente resultados aparentemente favorables.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Qué debe hacerse antes de establecer un ajuste ante una desviación del rendimiento digital?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Modificar al mismo tiempo todos los canales disponibles.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Cambiar las metas para que coincidan con los resultados.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Suspender las acciones sin revisar las cifras obtenidas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Verificar todos los datos y las condiciones de medición.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Qué acción corresponde a la etapa de medición en un proceso de optimización digital?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Recopilar datos después del ajuste para medir sus efectos.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto:
+                'Elegir canales nuevos sin consultar resultados anteriores.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Cambiar todos los indicadores utilizados en la evaluación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Concluir sin contrastar los resultados previos y actuales.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 20,
+          texto:
+            '¿Cuál es la función de un informe de resultados en la mejora continua?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Sustituir el análisis de indicadores por opiniones generales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Incluir únicamente valores superiores a las cifras previstas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Organizar indicadores y hallazgos para apoyar las decisiones.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto:
+                'Garantizar mejoras instantáneas con cada ajuste ya realizado.',
               esCorrecta: false,
             },
           ],
