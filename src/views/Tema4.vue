@@ -258,15 +258,15 @@
                     tr.ajuste-color-tabla
                       td.ajuste-border-tabla.texto-left.text-weight-bold Comercial
                       td.ajuste-border-tabla.texto-left Precios y condiciones de oferta.
-                      td.texto-left Mantener actualizada.
+                      td.texto-left Mantener actualizada
                     tr
                       td.ajuste-border-tabla.texto-left.text-weight-bold Operativa
                       td.ajuste-border-tabla.texto-left Pedidos y estados de entrega.
-                      td.texto-left Organizar y controlar.
+                      td.texto-left Organizar y controlar
                     tr.ajuste-color-tabla
                       td.ajuste-border-tabla.texto-left.text-weight-bold Contacto
                       td.ajuste-border-tabla.texto-left Información suministrada para comunicación.
-                      td.texto-left Utilizar según su finalidad.
+                      td.texto-left Utilizar según su finalidad
                     tr
                       td.ajuste-border-tabla.texto-left.text-weight-bold Transaccional
                       td.ajuste-border-tabla.texto-left Registros asociados a operaciones.
@@ -274,7 +274,7 @@
                     tr.ajuste-color-tabla
                       td.ajuste-border-tabla.texto-left.text-weight-bold Contenido
                       td.ajuste-border-tabla.texto-left Textos, imágenes y recursos digitales.
-                      td.texto-left Controlar su procedencia y condiciones de uso.
+                      td.texto-left Controlar su procedencia y condiciones de uso
           .row.justify-content-center.align-items-center.mb-5
             .col-xl.mb-4.mb-lg-0
               .box___style_1(data-aos="fade-right").mb-3
